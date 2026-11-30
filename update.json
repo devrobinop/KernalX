@@ -3,7 +3,7 @@
   "showWhatsNew": true,
   "whatsNew": "What's New in Kernelx 3.0\n\nFree Fire MAX (India)  v2.133.1\n  • HWBP updated\n\nFree Fire MAX (Global)  v2.132.1\n  • HWBP not yet updated for this version\n\nFree Fire (Global)  v1.132.1\n  • HWBP not yet updated for this version\n\nFree Fire (India)  v1.134.1\n  • HWBP updated\n\n Hwbp Not works properly in Twt!!.",
   "updateLink": "https://github.com/devrobinop/KernalX/releases/download/Kernelx/Kernelx_1.0.apk",
-  "versionName": "1.0",
-  "versionCode": 1,
+  "versionName": "3.0",
+  "versionCode": 3,
   "isCancelable": false
 }
